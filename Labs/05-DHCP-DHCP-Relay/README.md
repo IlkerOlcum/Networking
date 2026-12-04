@@ -53,7 +53,7 @@ obtain an IP address from a DHCP server.
 - `show ip dhcp pool`
 - `show ip dhcp conflict`
 - `show ip dhcp server statistics`
-- `show ip interface brief`
+- `show ip interface brief` 
 - `show running-config`
 - `ipconfig /all`
 - `ipconfig /release`

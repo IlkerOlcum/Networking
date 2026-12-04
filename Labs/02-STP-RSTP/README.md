@@ -23,13 +23,7 @@ This lab focuses on Layer 2 redundancy, loop prevention, and spanning tree optim
 - RSTP (IEEE 802.1w)
 - Rapid PVST+
 
-## Verification Commands
 
-- `show spanning-tree`
-- `show spanning-tree vlan 10`
-- `show spanning-tree root`
-- `show spanning-tree summary`
-- `show spanning-tree inconsistentports`
 
 ## Lab Scenarios
 
@@ -44,3 +38,11 @@ during link failures.
 ### Scenario 3 - STP Security
 Configure PortFast, BPDU Guard, and Root Guard
 to protect the Layer 2 network.
+
+## Verification Commands
+
+- `show spanning-tree`
+- `show spanning-tree vlan 10`
+- `show spanning-tree root`
+- `show spanning-tree summary`
+- `show spanning-tree inconsistentports`

@@ -1,45 +1,69 @@
-# Networking
+# Networking & Network Security
 
-Notes, labs, and hands-on practice related to networking and network security.
+Cisco CCNA-certified professional with a focus on network infrastructure, network security, and troubleshooting.
 
-## Topics
+This repository showcases networking knowledge, hands-on lab projects, device configurations, and network security implementations.
 
-### Network Fundamentals
-- OSI Model
-- TCP/IP Model
-- Ethernet
-- MAC Addressing
-- IPv4 & IPv6
-- Subnetting
-- ARP
+## Certification
+
+- Cisco Certified Network Associate (CCNA) – December 2026
+
+## Technical Skills
 
 ### Routing & Switching
-- Static Routing
-- Dynamic Routing
-- VLANs
-- Trunking
-- Inter-VLAN Routing
-- STP
-- EtherChannel
+- IPv4 & IPv6 Addressing and Subnetting
+- Static and Dynamic Routing
+- OSPF
+- VLANs and Inter-VLAN Routing
+- 802.1Q Trunking
+- STP & RSTP
+- EtherChannel (LACP & PAgP)
+- HSRP
 
-### IP Services
-- DHCP
-- NAT
+### Network Services
+- DHCP & DHCP Relay
+- Static NAT, Dynamic NAT & PAT
 - DNS
 - NTP
 - SSH
-- Syslog
+- SNMP & Syslog
 
-### Security Fundamentals
-- ACLs
+### Network Security
+- Standard & Extended ACLs
 - Port Security
-- VPN Basics
-- Basic Firewall Concepts
+- DHCP Snooping
+- BPDU Guard & Root Guard
 - Network Segmentation
+- Firewall Fundamentals
+- VPN Fundamentals
 
-### Wireless & Automation
-- WLAN Basics
-- Wireless Security
-- Network Automation
+### Wireless Networking
+- Wireless LAN Controllers (WLC)
+- Access Point Modes
+- WPA2 & WPA3
+- Wireless Architecture
+
+### Network Automation
 - REST APIs
-- SDN Basics
+- JSON & YAML
+- Ansible Fundamentals
+- Software-Defined Networking (SDN)
+
+## Hands-on Lab Projects
+
+- Enterprise Network Infrastructure — Planned
+- Network Security & Hardening — Planned
+- Firewall & VPN Implementation — Planned
+
+## Tools
+
+- Cisco Packet Tracer
+- Cisco IOS CLI
+- Wireshark
+
+## Current Learning Focus
+
+- Fortinet FortiGate NGFW
+- Firewall Administration
+- IPsec & Remote Access VPN
+- Network Security Engineering

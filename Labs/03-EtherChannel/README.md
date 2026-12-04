@@ -4,7 +4,7 @@
 
 This lab focuses on link aggregation, network redundancy,
 increased bandwidth, and load balancing using EtherChannel.
-
+ 
 ## Lab Objectives
 
 - Configure Layer 2 EtherChannel

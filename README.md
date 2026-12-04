@@ -81,6 +81,8 @@ This repository documents my technical knowledge, hands-on lab experience, netwo
 ## Current Learning Focus
 
 - Fortinet FortiGate NGFW
+- Palo Alto Networks NGFW
 - Firewall Configuration & Administration
+- Security Policies & NAT
 - Site-to-Site & Remote Access VPN
 - Network Security Engineering

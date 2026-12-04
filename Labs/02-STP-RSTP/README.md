@@ -30,3 +30,17 @@ This lab focuses on Layer 2 redundancy, loop prevention, and spanning tree optim
 - `show spanning-tree root`
 - `show spanning-tree summary`
 - `show spanning-tree inconsistentports`
+
+## Lab Scenarios
+
+### Scenario 1 - STP Configuration
+Configure root bridge election, bridge priority,
+path cost, and port roles.
+
+### Scenario 2 - RSTP Configuration
+Implement Rapid PVST+ and test network convergence
+during link failures.
+
+### Scenario 3 - STP Security
+Configure PortFast, BPDU Guard, and Root Guard
+to protect the Layer 2 network.

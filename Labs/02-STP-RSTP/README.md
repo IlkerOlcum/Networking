@@ -14,7 +14,7 @@ This lab focuses on Layer 2 redundancy, loop prevention, and spanning tree optim
 - Configure BPDU Guard and Root Guard
 - Test redundancy and network convergence
 - Troubleshoot spanning tree issues
-
+ 
 ## Technologies
 
 - Cisco IOS

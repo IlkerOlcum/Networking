@@ -5,7 +5,7 @@
 Configure VLANs, 802.1Q trunking, and inter-VLAN routing
 using two different routing methods in Cisco Packet Tracer.
 
-## Technologies & Configurations
+## Technologies & Configurations 
 
 - VLAN Creation and Assignment
 - Access and Trunk Ports

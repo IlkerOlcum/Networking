@@ -1,20 +1,28 @@
 # Networking & Network Security
 
-Cisco CCNA-certified professional with a focus on network infrastructure, network security, and troubleshooting.
+Cisco Certified Network Associate (CCNA) with a focus on network infrastructure, network security, and troubleshooting.
 
-This repository showcases networking knowledge, hands-on lab projects, device configurations, and network security implementations.
+This repository documents my technical knowledge, hands-on lab projects, network configurations, and security implementations.
 
 ## Certification
 
-- Cisco Certified Network Associate (CCNA) – December 2026
+- Cisco Certified Network Associate (CCNA)
+- Issued: December 4, 2026
+- Valid Until: December 4, 2029
 
 ## Technical Skills
 
+### Network Fundamentals
+- OSI & TCP/IP Models
+- IPv4 & IPv6 Addressing
+- Subnetting & VLSM
+- Ethernet, ARP & MAC Addressing
+- Network Architectures
+
 ### Routing & Switching
-- IPv4 & IPv6 Addressing and Subnetting
-- Static and Dynamic Routing
+- Static & Dynamic Routing
 - OSPF
-- VLANs and Inter-VLAN Routing
+- VLANs & Inter-VLAN Routing
 - 802.1Q Trunking
 - STP & RSTP
 - EtherChannel (LACP & PAgP)
@@ -27,27 +35,31 @@ This repository showcases networking knowledge, hands-on lab projects, device co
 - NTP
 - SSH
 - SNMP & Syslog
+- QoS Fundamentals
 
 ### Network Security
 - Standard & Extended ACLs
 - Port Security
 - DHCP Snooping
+- Dynamic ARP Inspection
 - BPDU Guard & Root Guard
 - Network Segmentation
 - Firewall Fundamentals
 - VPN Fundamentals
+- AAA & 802.1X
 
 ### Wireless Networking
 - Wireless LAN Controllers (WLC)
 - Access Point Modes
 - WPA2 & WPA3
-- Wireless Architecture
+- Wireless Network Architecture
 
 ### Network Automation
 - REST APIs
 - JSON & YAML
 - Ansible Fundamentals
 - Software-Defined Networking (SDN)
+- Controller-Based Networking
 
 ## Hands-on Lab Projects
 
@@ -55,7 +67,7 @@ This repository showcases networking knowledge, hands-on lab projects, device co
 - Network Security & Hardening — Planned
 - Firewall & VPN Implementation — Planned
 
-## Tools
+## Tools & Technologies
 
 - Cisco Packet Tracer
 - Cisco IOS CLI
@@ -64,6 +76,6 @@ This repository showcases networking knowledge, hands-on lab projects, device co
 ## Current Learning Focus
 
 - Fortinet FortiGate NGFW
-- Firewall Administration
-- IPsec & Remote Access VPN
+- Firewall Configuration & Administration
+- Site-to-Site & Remote Access VPN
 - Network Security Engineering

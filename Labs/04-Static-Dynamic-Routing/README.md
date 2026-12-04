@@ -7,7 +7,7 @@ configuration, dynamic routing with OSPF, path selection,
 network redundancy, and routing troubleshooting.
 
 ## Lab Objectives
-
+ 
 - Configure IPv4 and IPv6 static routes
 - Configure default routes
 - Implement floating static routes

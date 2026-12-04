@@ -12,7 +12,7 @@ using two different routing methods in Cisco Packet Tracer.
 - 802.1Q Encapsulation
 - Native VLAN
 - Allowed VLANs
-- Inter-VLAN Routing with Router-on-a-Stick (ROAS)
+- Inter-VLAN Routing with Router-on-a-Stick (ROAS) 
 - Inter-VLAN Routing with Layer 3 Switch (SVI)
 - IP Addressing and Default Gateways
 - Connectivity Verification

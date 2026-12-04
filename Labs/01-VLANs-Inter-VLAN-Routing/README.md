@@ -18,6 +18,17 @@ using two different routing methods in Cisco Packet Tracer.
 - Connectivity Verification
 - Network Troubleshooting
 - 
+
+
+## Lab Scenarios
+
+### Scenario 1 - Router-on-a-Stick
+Inter-VLAN routing using router subinterfaces.
+
+### Scenario 2 - Layer 3 Switching
+Inter-VLAN routing using Switch Virtual Interfaces
+(SVIs) and IP routing.
+
 ## Verification Commands
 
 - `show vlan brief`
@@ -28,12 +39,3 @@ using two different routing methods in Cisco Packet Tracer.
 - `show running-config`
 - `ping`
 - `traceroute`
-
-## Lab Scenarios
-
-### Scenario 1 - Router-on-a-Stick
-Inter-VLAN routing using router subinterfaces.
-
-### Scenario 2 - Layer 3 Switching
-Inter-VLAN routing using Switch Virtual Interfaces
-(SVIs) and IP routing.

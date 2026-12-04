@@ -17,6 +17,17 @@ using two different routing methods in Cisco Packet Tracer.
 - IP Addressing and Default Gateways
 - Connectivity Verification
 - Network Troubleshooting
+- 
+## Verification Commands
+
+- `show vlan brief`
+- `show interfaces trunk`
+- `show interfaces switchport`
+- `show ip interface brief`
+- `show ip route`
+- `show running-config`
+- `ping`
+- `traceroute`
 
 ## Lab Scenarios
 

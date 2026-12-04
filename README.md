@@ -2,7 +2,7 @@
 
 Cisco Certified Network Associate (CCNA) with a focus on network infrastructure, network security, and troubleshooting.
 
-This repository documents my technical knowledge, hands-on lab projects, network configurations, and security implementations.
+This repository documents my technical knowledge, hands-on lab experience, network configurations, and security implementations.
 
 ## Certification
 
@@ -61,11 +61,16 @@ This repository documents my technical knowledge, hands-on lab projects, network
 - Software-Defined Networking (SDN)
 - Controller-Based Networking
 
-## Hands-on Lab Projects
+## Hands-on Lab Experience
 
-- Enterprise Network Infrastructure — Planned
-- Network Security & Hardening — Planned
-- Firewall & VPN Implementation — Planned
+- VLAN Configuration & Inter-VLAN Routing
+- OSPF & Static Routing
+- STP, RSTP & EtherChannel
+- DHCP, NAT & PAT Configuration
+- Access Control Lists (ACLs)
+- Port Security & DHCP Snooping
+- SSH & Network Device Management
+- Network Troubleshooting
 
 ## Tools & Technologies
 

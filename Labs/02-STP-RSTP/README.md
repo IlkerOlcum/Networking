@@ -4,6 +4,7 @@
 
 This lab focuses on Layer 2 redundancy, loop prevention, and spanning tree optimization in switched networks.
 
+
 ## Lab Objectives
 
 - Configure STP and Rapid PVST+
@@ -23,7 +24,9 @@ This lab focuses on Layer 2 redundancy, loop prevention, and spanning tree optim
 - RSTP (IEEE 802.1w)
 - Rapid PVST+
 
+## Network Topology
 
+![STP, RSTP and Layer 2 Security](STP-RSTP-Security.png)
 
 ## Lab Scenarios
 

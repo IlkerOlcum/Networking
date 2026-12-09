@@ -4,7 +4,9 @@
 
 This lab focuses on link aggregation, network redundancy,
 increased bandwidth, and load balancing using EtherChannel.
- 
+ ## Network Topology
+
+![EtherChannel LACP and PAgP Topology](EtherChannel-LACP-PAgP.png)
 ## Lab Objectives
 
 - Configure Layer 2 EtherChannel

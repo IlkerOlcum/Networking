@@ -3,7 +3,7 @@
 ## Objective
 ## Router-on-a-Stick Topology
 
-![Router-on-a-Stick Topology](ROAS.webp)
+![Router-on-a-Stick Topology](ROAS.png)
 
 Configure VLANs, 802.1Q trunking, and inter-VLAN routing
 using two different routing methods in Cisco Packet Tracer.

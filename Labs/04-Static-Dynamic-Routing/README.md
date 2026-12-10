@@ -1,4 +1,6 @@
 # Static & Dynamic Routing
+### Verification Screenshot
+![Static and OSPF Routing](static-ospf-routing-verification.png)
 
 ## Overview
 

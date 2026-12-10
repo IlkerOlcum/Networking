@@ -1,5 +1,6 @@
 # NAT & PAT
-
+### Verification Screenshot
+![NAT and PAT Verification](nat-pat-verification.png)
 ## Overview
 
 This lab focuses on Network Address Translation,

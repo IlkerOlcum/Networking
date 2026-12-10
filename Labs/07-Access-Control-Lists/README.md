@@ -1,5 +1,7 @@
 # Access Control Lists (ACLs)
 
+### Verification Screenshot
+![ACL Verification](acl-verification.png)
 ## Overview
 
 This lab focuses on network traffic filtering,

@@ -1,4 +1,6 @@
 # Layer 2 Security
+### Verification Screenshot
+![Layer 2 Security](layer2-security-verification.png)
 
 ## Overview
 

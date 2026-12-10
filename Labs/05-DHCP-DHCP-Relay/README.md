@@ -1,5 +1,7 @@
 # DHCP & DHCP Relay
 
+### Verification Screenshot
+![DHCP Verification](dhcp-verification.png)
 ## Overview
 
 This lab focuses on automatic IP address assignment,
